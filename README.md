@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Voting Ketua Kelas (voting-ketua-kelas)
 
-## Getting Started
+**Contract ID:**  
+`ST14KJZS8BBYDV72YKCAVXX8WHNS1A2JA7ZGE6QE8.voting-ketua-kelas`
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Project Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Voting Ketua Kelas is a decentralized voting system built on the Stacks blockchain. It enables students to vote securely and transparently for their class president ("Ketua Kelas") using blockchain technology.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The project uses Stacks smart contracts and the Hiro Wallet (Leather) to ensure tamper-proof voting, removing the risk of fraud commonly seen in traditional voting methods.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Features
 
-To learn more about Next.js, take a look at the following resources:
+- Connect your Hiro Wallet (Leather) to the app
+- Mint voting tokens to gain voting power
+- Add candidates with vision statements
+- Vote on-chain for your chosen candidate
+- Declare the winning candidate based on vote counts
+- View real-time STX balance and voting status
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
 
-## Deploy on Vercel
+- **Blockchain:** Stacks (Clarity smart contracts)  
+- **Wallet:** Hiro Wallet (Leather)  
+- **Frontend:** React, Next.js, Tailwind CSS  
+- **Stacks SDK:** `@stacks/connect` for wallet integration and transaction signing  
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## How to Use
+
+1. Connect your wallet using Hiro Wallet (Leather).  
+2. Mint voting tokens to participate in the election.  
+3. Add candidates (if authorized) with their names and vision statements.  
+4. Cast your vote for your preferred candidate.  
+5. After voting ends, declare the elected candidate as the winner.  
+
+---
+
+## Contract Address
+
